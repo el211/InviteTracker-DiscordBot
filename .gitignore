@@ -1,0 +1,25 @@
+# Go build/cache
+.gocache/
+bin/
+dist/
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+invitetrackerbot
+invitetrackerbot.exe
+
+# JetBrains
+.idea/
+*.iml
+
+# Env / local config
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

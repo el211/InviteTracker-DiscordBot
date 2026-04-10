@@ -1,0 +1,55 @@
+guild_id: ""
+logging_channel_id: ""
+welcome_channel_id: ""
+database_path: "invite_tracker.db"
+ranking_mode: "effective"
+admin_role_ids: []
+admin_cooldown: "5s"
+welcome_message: "{member} joined. Invited by {inviter}."
+unknown_join_reason: "unable to determine invite with confidence"
+
+embed:
+  primary_color: 5793266
+  success_color: 5763719
+  warning_color: 16705372
+  error_color: 15548997
+
+fake_detection:
+  minimum_account_age: "72h"
+  quick_leave_threshold: "30m"
+  check_default_avatar: true
+  check_suspicious_pattern: true
+  burst_join_window: "10m"
+  burst_join_threshold: 3
+
+leaderboard:
+  page_size: 10
+  mode: "effective"
+  count_leaves: true
+  count_fake: false
+  include_bonus: true
+  sort_descending: true
+  display_top_limit: 100
+
+rewards:
+  milestones:
+    - key: "5-invites"
+      threshold: 5
+      role_id: ""
+      bonus_invites: 0
+      log_message: "{user} reached {milestone}"
+    - key: "10-invites"
+      threshold: 10
+      role_id: ""
+      bonus_invites: 1
+      log_message: "{user} reached {milestone}"
+    - key: "25-invites"
+      threshold: 25
+      role_id: ""
+      bonus_invites: 3
+      log_message: "{user} reached {milestone}"
+    - key: "50-invites"
+      threshold: 50
+      role_id: ""
+      bonus_invites: 5
+      log_message: "{user} reached {milestone}"

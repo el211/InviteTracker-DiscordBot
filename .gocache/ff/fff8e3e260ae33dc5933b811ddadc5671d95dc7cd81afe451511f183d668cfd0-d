@@ -1,0 +1,12 @@
+./bot.go
+./commands.go
+./config.go
+./fakedetection.go
+./handlers.go
+./inviteservice.go
+./leaderboard.go
+./main.go
+./models.go
+./rewards.go
+./storage.go
+./util.go
